@@ -5,7 +5,7 @@ Each packet CLI command contains a destination, a packet ID, and optionally one 
 | --- | --- |
 | `bcast` or `10.0.0.255` or `255` | Send the packet over broadcast. |
 | `mcast` or `224.0.0.3` | Send the packet over multicast. |
-| `<board>` | Send the packet to a specific board. `<board>` can be either the name of the board (e.g. `ac2`), the last chunk of its IP (e.g. `12`), or its entire IP (e.g. `10.0.0.12`). |
+| `<board>` | Send the packet to a specific board. `<board>` can be either the name of the board (e.g. `ac2`), the last byte of its IP (e.g. `12`), or its entire IP (e.g. `10.0.0.12`). |
 | `localhost/<board>` or `127.0.0.1/<board>` | Send the packet to localhost, adding additional metadata to make the dashboard interpret it as coming from `<board>`. This doesn't do true IP spoofing, but rather it adds extra fields that dashboard explicity treats as the source IP. |
 
 # Packet IDs
